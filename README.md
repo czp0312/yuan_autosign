@@ -66,7 +66,7 @@ YCOO_USERNAME="你的用户名" YCOO_PASSWORD="你的密码" python sign.py
 
 GitHub 会在仓库 60 天无活动后自动停用定时 Actions。为避免签到任务被停用，`keepalive` 工作流在**每月 1 号北京时间 11:00** 自动更新下面的时间戳并提交推送（也可在 Actions 页面手动触发）：
 
-最近自动保活：2026-11-01 10:13 UTC
+最近自动保活：2026-12-01 20:37 UTC
 
 ## 免责声明
 
